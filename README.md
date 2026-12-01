@@ -1,6 +1,6 @@
 ## Hi there, I'm Andrew 👋
 
-📍 Coastal Carolina University | 📚 Computer Science Senior | 👨‍💻 Web App Penetration Testing | Founder Novic LLC
+📍 Coastal Carolina University | 📚 Computer Science Senior | Freelanced Websites as Founder of Novic LLC | Soon to be Ironman triathlete
 
 Computer Science Senior interested in Cybersecurity, looking to pursue a career in anything computer science related full-time. Graduating May 2027. Sold websites as Founder of Novic LLC during junior year (novicagency.com) Soon to be an Ironman triathlete.
 
